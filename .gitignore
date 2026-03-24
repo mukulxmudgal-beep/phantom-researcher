@@ -1,0 +1,6 @@
+venv/
+data/
+__pycache__/
+*.pyc
+research_log.jsonl
+data_download.log
